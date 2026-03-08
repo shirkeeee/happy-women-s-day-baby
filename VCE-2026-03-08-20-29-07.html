@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Women's Day 💜</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(135deg,#ffb6d9,#ffd6f0);
+height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+transition:0.5s;
+}
+
+h1{
+color:#7a004f;
+margin-bottom:40px;
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(2,160px);
+gap:25px;
+}
+
+.envelope{
+width:160px;
+height:110px;
+background:#ff4d88;
+border-radius:10px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 6px 12px rgba(0,0,0,0.2);
+}
+
+.envelope:hover{
+transform:scale(1.08);
+}
+
+#letterBox{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+padding:25px;
+border-radius:14px;
+width:300px;
+max-width:90%;
+display:none;
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+#letterText{
+color:#7a004f;
+font-size:16px;
+line-height:1.6;
+}
+
+.closeBtn{
+margin-top:15px;
+padding:8px 16px;
+border:none;
+background:#ff4d88;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Women's Day Sumedhaaa 💜</h1>
+
+<div class="container">
+<div class="envelope" onclick="openLetter(0)">💌 Your Smile</div>
+<div class="envelope" onclick="openLetter(1)">💌 Your Eyes</div>
+<div class="envelope" onclick="openLetter(2)">💌 Our Dreams</div>
+<div class="envelope" onclick="openLetter(3)">💌 My Love</div>
+</div>
+
+<div id="letterBox">
+<p id="letterText"></p>
+<button class="closeBtn" onclick="closeLetter()">Close</button>
+</div>
+
+<script>
+
+const letters = [
+
+"baby your smile is so cute. i just wanna kiss those soft red lips all the time and show you how much i love youuu. i miss those lipss so much baby:(",
+
+"I just get lost in those beautiful eyes of yours. I see our whole future in them. everytime i look at you im just like the Lego Batman,Godd you're so beautiful",
+
+"We're going to achieve our dreams together and grow together. I want to spend my life with you my baby. You mean the world to me🫶🏻",
+
+"Baby I love you so much. I just want to hold you close and never let you go. I miss you so much… let's meet soon 😭"
+
+];
+
+function openLetter(index){
+
+document.getElementById("letterText").innerText = letters[index];
+document.getElementById("letterBox").style.display = "block";
+
+if(index === 0){
+document.body.style.background = "url('https://media.giphy.com/media/In0Lpu4FVivjISX9HT/giphy.gif') center/cover no-repeat";
+}
+else if(index === 1){
+document.body.style.background = "url('https://media.giphy.com/media/l3q2tzon8OCC7BqmY/giphy.gif') center/cover no-repeat";
+}
+else if(index === 2){
+document.body.style.background = "url('https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif') center/cover no-repeat";
+}
+else if(index === 3){
+document.body.style.background = "url('https://media.giphy.com/media/fFa05KbZowXiEIyRse/giphy.gif') center/cover no-repeat";
+}
+
+}
+
+function closeLetter(){
+document.getElementById("letterBox").style.display = "none";
+document.body.style.background = "linear-gradient(135deg,#ffb6d9,#ffd6f0)";
+}
+
+</script>
+
+</body>
+</html>
